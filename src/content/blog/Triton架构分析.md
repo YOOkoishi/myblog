@@ -2,7 +2,7 @@
 title: triton架构分析 序 
 description: triton 
 pubDate: 2026-10-22
-image: /image/triton.png
+image: /image/triton/triton-logo.png
 categories:
   - tech
 tags:
@@ -29,5 +29,6 @@ Triton 是由 MLIR 构建的。 实际上，早期的 Triton 并没有使用 MLI
 
 2020年后，原作者 Philippe Tillet 加入 OpenAI，OpenAI 接手并重写，2021 年发布 1.0 版本，编译器架构迁移到 MLIR 之上,作为一个开源项目发展至今。
 
-## Triton 和其他 AI 编译器的区别
+//## Triton 和其他 AI 编译器的区别
 
+## Triton 的基础架构
